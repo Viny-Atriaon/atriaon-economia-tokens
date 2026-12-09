@@ -20,7 +20,7 @@ Promete "71x menos tokens" montando um mapa (grafo) do projeto.
 **Se um dia testar:**
 1. Instalar a versão fixa `graphifyy==0.9.80`, **sem** `graphify install` e **sem** `/graphify`.
 2. Gerar só o grafo do código, sem enviar nada para fora: `GRAPHIFY_BACKEND=none graphify extract . --code-only`.
-3. Fazer numa cópia separada (worktree), numa pasta só (ex.: `apps/backend` do `atriaon_system`).
+3. Fazer numa cópia separada (worktree), numa pasta só (ex.: `apps/backend` de um monorepo).
 4. Comparar 6 a 8 tarefas reais com e sem o grafo; manter só se cortar pelo menos 30% dos tokens com o mesmo acerto.
 
 **Alternativa mais confiável para o mesmo problema:** o plugin oficial `typescript-lsp`, que acha definições e referências pelo próprio compilador.
@@ -38,4 +38,4 @@ Toda skill, plugin, MCP ou hook do agente é tratado como **dependência** (cand
 
 ## Outro item guardado, nunca analisado
 
-Na planilha de links do grupo "Backup viny" (30/09/2026) há um post do Instagram do perfil "O Guia da IA" sobre um "proxy" para "economizar bastante tokens" no Claude Code. Só o link foi guardado; nunca foi aberto nem avaliado.
+Numa planilha interna de links (30/09/2026) há um post do Instagram do perfil "O Guia da IA" sobre um "proxy" para "economizar bastante tokens" no Claude Code. Só o link foi guardado; nunca foi aberto nem avaliado.

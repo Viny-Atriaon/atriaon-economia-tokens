@@ -1,10 +1,10 @@
 # Regra 2 — Fable só onde precisa (antecessora da Regra 1)
 
-**Pedido geral do Owner, 29/11/2026**, no meio do site da American Service:
+**Pedido geral do Owner, 29/11/2026**, no meio de um projeto de site:
 
 > "em momentos que a tarefa não precisar do Fable use o Opus para que não zere o limite semanal rápido"
 
-Ele já tinha pedido o mesmo no Simplifica Igreja; a partir daí passou a valer para todos os projetos. Em 04/12/2026 ela foi ampliada para os quatro modelos ([Regra 1](01-modelo-por-tarefa.md)).
+Ele já tinha pedido o mesmo em outro projeto; a partir daí passou a valer para todos os projetos. Em 04/12/2026 ela foi ampliada para os quatro modelos ([Regra 1](01-modelo-por-tarefa.md)).
 
 ## Como aplicar
 
